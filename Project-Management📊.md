@@ -38,7 +38,7 @@ This document outlines the process for approving new issues in the SMARTJ projec
 
 * Only after the issue is fully approved can work begin on addressing it.
 
-# Additional Considerations
+## Additional Considerations
 * **Urgent Issues**: In case of critical bugs or time-sensitive issues, a simpler, much faster approval process may be used, which should be agreed upon by at least three team members.
 * **Reproducibility**: For bug reports, the team must verify that the issue is reproducible before approval.
 
