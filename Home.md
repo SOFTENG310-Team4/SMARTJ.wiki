@@ -6,6 +6,7 @@ Please check out our [README](README.md) and [Contributing Guidelines](CONTRIBUT
 
 ## Wiki Quick Access
 * [Contributions By Each Member 🖥️](https://github.com/SOFTENG310-Team4/SMARTJ/wiki/Contributions-By-Each-Member-%F0%9F%96%A5%EF%B8%8F)
+* [Development Journey📈](https://github.com/SOFTENG310-Team4/SMARTJ/wiki/Development-Journey-%F0%9F%93%88)
 * [List of Contributors 👥](https://github.com/SOFTENG310-Team4/SMARTJ/wiki/List-of-Contributors-%F0%9F%91%A5)
 * [Project Management📊](https://github.com/SOFTENG310-Team4/SMARTJ/wiki/Project-Management%F0%9F%93%8A)
 * [Security and Vulnerabilities 🔒](https://github.com/SOFTENG310-Team4/SMARTJ/wiki/Security-and-Vulnerabilities-%F0%9F%94%92)
