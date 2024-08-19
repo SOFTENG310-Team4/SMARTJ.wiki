@@ -31,7 +31,6 @@ We are actively monitoring the situation and considering the following future im
 
 1. Regularly checking for updates to `react-scripts` and updating as soon as a new version addressing these vulnerabilities is released.
 2. Investigating alternatives to Create React App that might offer more up-to-date dependencies and better security, such as Next.js or manually configuring Webpack.
-3. Exploring the possibility of ejecting from Create React App to have more control over our dependencies, although this comes with increased maintenance overhead.
 
 We understand the importance of security and are committed to addressing these vulnerabilities as soon as feasible solutions become available.
 
