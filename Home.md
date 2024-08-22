@@ -2,7 +2,7 @@
 
 SMARTJ is a web application designed to help active job seekers practice their interview skills and find available jobs in their field of study. This Wiki serves as a comprehensive resource for contributors and users of the SMARTJ project.
 
-Please check out our [README](README.md) and [Contributing Guidelines](CONTRIBUTING.md) to get started and further improve the project ❤️
+Please check out our [README](https://github.com/SOFTENG310-Team4/SMARTJ/blob/main/README.md) and [Contributing Guidelines](https://github.com/SOFTENG310-Team4/SMARTJ/blob/main/CONTRIBUTING.md) to get started and further improve the project ❤️
 
 ## Wiki Quick Access
 * [Contributions By Each Member 🖥️](https://github.com/SOFTENG310-Team4/SMARTJ/wiki/Contributions-By-Each-Member-%F0%9F%96%A5%EF%B8%8F)
