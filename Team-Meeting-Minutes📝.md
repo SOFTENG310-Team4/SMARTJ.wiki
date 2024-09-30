@@ -22,4 +22,6 @@
 ## Meeting 1 - 30/09/2024
 * Showcased current work done on the project.
 * Members assigned to work on each issue
+* Albert currently working on feedback system
+* Max will be working with analytics
 
