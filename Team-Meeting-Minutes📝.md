@@ -20,3 +20,6 @@
 # A2 Meeting Minutes
 
 ## Meeting 1 - 30/09/2024
+* Showcased current work done on the project.
+* Members to be assigned into groups to work on the issues
+
