@@ -16,3 +16,7 @@
 * Discussed how we should deal with some of the functionalities' implementation, such as connecting the settings page with the video page.
 * Assigned tasks for each member to work on, and finish by end of week (18th August)
 * Group came together to approve issues of these assigned tasks
+
+# A2 Meeting Minutes
+
+## Meeting 1 - 30/09/2024
