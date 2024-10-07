@@ -12,6 +12,7 @@ A1 represents the initial release phase of the SMARTJ projects. By breaking down
 | Rusiru Dharmasekhara |  |
 
 # A2
+These are the tasks performed after the inheritance of SmartJ by Group 3
 | Contributor | Tasks |
 | --- | --- |
 | Allan Xu | Worked on adding backend support and testing |
