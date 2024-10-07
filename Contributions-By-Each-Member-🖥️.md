@@ -11,4 +11,15 @@ A1 represents the initial release phase of the SMARTJ projects. By breaking down
 | Jaewon Kim |  |
 | Rusiru Dharmasekhara |  |
 
+# A2
+| Contributor | Tasks |
+| --- | --- |
+| Allan Xu | Worked on adding backend support and testing |
+| Albert Sun | Worked on integration with ChatGPT |
+| Quaid Sage | Worked on CSS / Styling of app |
+| Joel Kendall | Worked on the CSS / JS refactor |
+| Maahir Nafis | Worked on video storage |
+| Max Chen | Worked on commenting and documentation |
+
+
 
