@@ -34,6 +34,14 @@ We are actively monitoring the situation and considering the following future im
 
 We understand the importance of security and are committed to addressing these vulnerabilities as soon as feasible solutions become available.
 
+### Known Bugs
+Sometimes a user is created by MongoDB malformed, leading to analytics being initialised into an array instead of an object. This causes issues for the performance chart as it is reading the session data incorrectly from the user's analytics.
+
+A current workaround is thus:
+1. Delete the token in localStorage for a login
+2. Delete the malformed user from the MongoDB database (recommended to use MongoDB Compass)
+3. Re-register the user
+
 ### Reporting Security Issues
 
 While we appreciate security consciousness, at this stage of our project, we are not actively seeking reports of additional security issues. Our focus is on addressing the known vulnerabilities mentioned above and delivering the core functionality of SMARTJ.
