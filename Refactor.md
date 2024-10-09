@@ -1,3 +1,5 @@
 A refactor of the project spearheaded by one of our members served the purpose of changing the structure of the project's CSS and JS for modularity. What this lead to was the creation of dedicated folders for JS and CSS within the src folder. This allows for a cleaner file structure where it is obvious what a file does based on its location, which in turn improves development by allowing for clear separation of concerns. 
 
 Equally inline styles were moved to dedicated CSS files in order to allow for easier maintainability of the frontend pages along with improved debugging, as previously a lot of the styles were either in App.css, inline or taken from the Bootstrap library. By making it dedicated, it is apparent where the styles are being applied and quickly allows for follow up as to why they are not applied correctly.
+
+An example would be that previously in the interview practice pages, each button were all inlined styled despite all sharing the same border style. Therefore the refactor abstracts this and allows easier targeting of elements for styling.
